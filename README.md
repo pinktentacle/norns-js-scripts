@@ -12,3 +12,10 @@ Written by `tools/publish-own-scripts.ps1` in norns-js; changes made here are ov
 - [rainforest](https://github.com/pinktentacle/rainforest) -- a rainforest, alive: rain, birds, monkeys, frogs and storms, with the forest on screen
 - [fireflies](https://github.com/pinktentacle/fireflies) -- a summer meadow at night, where fireflies learn to flash together
 - [mycelium](https://github.com/pinktentacle/mycelium) -- a fungus under the forest floor: feed it, touch it, and hear the signals it carries
+- [kebyar](https://github.com/pinktentacle/kebyar) -- a Balinese gong kebyar in a village pavilion: it plays its piece, and you can lead it
+- [cham](https://github.com/pinktentacle/cham) -- the ritual music of a Tibetan monastery on a feast day: horns, drums, cymbals and monks, and you lead the rite
+- [mani](https://github.com/pinktentacle/mani) -- prayer wheels on a Himalayan hillside: spin them and their bells ring, or let the day play on its own
+- [luthier](https://github.com/pinktentacle/luthier) -- make an instrument, a marimba, a zither, drums or a flute, and hear what you made
+- [parrot](https://github.com/pinktentacle/parrot) -- a cockatoo that listens to its teacher and talks back, sewing together pieces of what it heard
+- [shingle](https://github.com/pinktentacle/shingle) -- the sea on a pebble beach: every stone the waves roll is a grain of sound
+- [howl](https://github.com/pinktentacle/howl) -- a Juno-106 screaming into a distortion pedal, and a drum machine: the French-house groove

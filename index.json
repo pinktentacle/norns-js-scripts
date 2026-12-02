@@ -84,6 +84,90 @@
       ],
       "repo": "https://github.com/pinktentacle/mycelium",
       "cover": "screenshots/summer.png"
+    },
+    {
+      "name": "kebyar",
+      "author": "pinktentacle",
+      "description": "a Balinese gong kebyar in a village pavilion: it plays its piece, and you can lead it",
+      "tags": [
+        "gamelan",
+        "generative",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/kebyar",
+      "cover": "screenshots/gamelan.png"
+    },
+    {
+      "name": "cham",
+      "author": "pinktentacle",
+      "description": "the ritual music of a Tibetan monastery on a feast day: horns, drums, cymbals and monks, and you lead the rite",
+      "tags": [
+        "ritual",
+        "drone",
+        "generative"
+      ],
+      "repo": "https://github.com/pinktentacle/cham",
+      "cover": "screenshots/court.png"
+    },
+    {
+      "name": "mani",
+      "author": "pinktentacle",
+      "description": "prayer wheels on a Himalayan hillside: spin them and their bells ring, or let the day play on its own",
+      "tags": [
+        "ambient",
+        "generative",
+        "physics"
+      ],
+      "repo": "https://github.com/pinktentacle/mani",
+      "cover": "screenshots/hillside.png"
+    },
+    {
+      "name": "luthier",
+      "author": "pinktentacle",
+      "description": "make an instrument, a marimba, a zither, drums or a flute, and hear what you made",
+      "tags": [
+        "physical modelling",
+        "instrument",
+        "toy"
+      ],
+      "repo": "https://github.com/pinktentacle/luthier",
+      "cover": "screenshots/frame.png"
+    },
+    {
+      "name": "parrot",
+      "author": "pinktentacle",
+      "description": "a cockatoo that listens to its teacher and talks back, sewing together pieces of what it heard",
+      "tags": [
+        "granular",
+        "sampler",
+        "toy"
+      ],
+      "repo": "https://github.com/pinktentacle/parrot",
+      "cover": "screenshots/lesson.png"
+    },
+    {
+      "name": "shingle",
+      "author": "pinktentacle",
+      "description": "the sea on a pebble beach: every stone the waves roll is a grain of sound",
+      "tags": [
+        "ambient",
+        "granular",
+        "physics"
+      ],
+      "repo": "https://github.com/pinktentacle/shingle",
+      "cover": "screenshots/beach.png"
+    },
+    {
+      "name": "howl",
+      "author": "pinktentacle",
+      "description": "a Juno-106 screaming into a distortion pedal, and a drum machine: the French-house groove",
+      "tags": [
+        "synth",
+        "drums",
+        "sequencer"
+      ],
+      "repo": "https://github.com/pinktentacle/howl",
+      "cover": "screenshots/playing.png"
     }
   ]
 }

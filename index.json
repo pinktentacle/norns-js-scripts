@@ -168,6 +168,18 @@
       ],
       "repo": "https://github.com/pinktentacle/howl",
       "cover": "screenshots/playing.png"
+    },
+    {
+      "name": "elsewhere",
+      "author": "pinktentacle",
+      "description": "thirteen places to sit in and listen to: rain, the sea, a waterfall, the deep, forests, a night outside, a fire, a blizzard, a canyon, a summit",
+      "tags": [
+        "ambient",
+        "soundscape",
+        "physics"
+      ],
+      "repo": "https://github.com/pinktentacle/elsewhere",
+      "cover": "screenshots/summit.png"
     }
   ]
 }

@@ -19,3 +19,4 @@ Written by `tools/publish-own-scripts.ps1` in norns-js; changes made here are ov
 - [parrot](https://github.com/pinktentacle/parrot) -- a cockatoo that listens to its teacher and talks back, sewing together pieces of what it heard
 - [shingle](https://github.com/pinktentacle/shingle) -- the sea on a pebble beach: every stone the waves roll is a grain of sound
 - [howl](https://github.com/pinktentacle/howl) -- a Juno-106 screaming into a distortion pedal, and a drum machine: the French-house groove
+- [elsewhere](https://github.com/pinktentacle/elsewhere) -- thirteen places to sit in and listen to: rain, the sea, a waterfall, the deep, forests, a night outside, a fire, a blizzard, a canyon, a summit

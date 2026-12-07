@@ -134,7 +134,7 @@
       "cover": "screenshots/frame.png"
     },
     {
-      "name": "parrot",
+      "name": "cockatoo",
       "author": "pinktentacle",
       "description": "a cockatoo that listens to its teacher and talks back, sewing together pieces of what it heard",
       "tags": [
@@ -142,7 +142,7 @@
         "sampler",
         "toy"
       ],
-      "repo": "https://github.com/pinktentacle/parrot",
+      "repo": "https://github.com/pinktentacle/cockatoo",
       "cover": "screenshots/lesson.png"
     },
     {
@@ -180,6 +180,42 @@
       ],
       "repo": "https://github.com/pinktentacle/elsewhere",
       "cover": "screenshots/summit.png"
+    },
+    {
+      "name": "rig",
+      "author": "pinktentacle",
+      "description": "two TB-303s, a TR-808 and a TR-909 on a grid: patterns, knobs that move, a song",
+      "tags": [
+        "drums",
+        "acid",
+        "sequencer"
+      ],
+      "repo": "https://github.com/pinktentacle/rig",
+      "cover": "screenshots/playing.png"
+    },
+    {
+      "name": "membrane",
+      "author": "pinktentacle",
+      "description": "a drum skin stretched over the grid: strike it and hear its modes, then glue its edges into a torus or a Klein bottle",
+      "tags": [
+        "physics",
+        "percussion",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/membrane",
+      "cover": "screenshots/drum.png"
+    },
+    {
+      "name": "atom",
+      "author": "pinktentacle",
+      "description": "eight hydrogen atoms: light them and hear their electrons come down the real levels, every jump a spectral line",
+      "tags": [
+        "physics",
+        "generative",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/atom",
+      "cover": "screenshots/cascade.png"
     }
   ]
 }

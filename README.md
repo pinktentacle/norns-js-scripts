@@ -16,7 +16,10 @@ Written by `tools/publish-own-scripts.ps1` in norns-js; changes made here are ov
 - [cham](https://github.com/pinktentacle/cham) -- the ritual music of a Tibetan monastery on a feast day: horns, drums, cymbals and monks, and you lead the rite
 - [mani](https://github.com/pinktentacle/mani) -- prayer wheels on a Himalayan hillside: spin them and their bells ring, or let the day play on its own
 - [luthier](https://github.com/pinktentacle/luthier) -- make an instrument, a marimba, a zither, drums or a flute, and hear what you made
-- [parrot](https://github.com/pinktentacle/parrot) -- a cockatoo that listens to its teacher and talks back, sewing together pieces of what it heard
+- [cockatoo](https://github.com/pinktentacle/cockatoo) -- a cockatoo that listens to its teacher and talks back, sewing together pieces of what it heard
 - [shingle](https://github.com/pinktentacle/shingle) -- the sea on a pebble beach: every stone the waves roll is a grain of sound
 - [howl](https://github.com/pinktentacle/howl) -- a Juno-106 screaming into a distortion pedal, and a drum machine: the French-house groove
 - [elsewhere](https://github.com/pinktentacle/elsewhere) -- thirteen places to sit in and listen to: rain, the sea, a waterfall, the deep, forests, a night outside, a fire, a blizzard, a canyon, a summit
+- [rig](https://github.com/pinktentacle/rig) -- two TB-303s, a TR-808 and a TR-909 on a grid: patterns, knobs that move, a song
+- [membrane](https://github.com/pinktentacle/membrane) -- a drum skin stretched over the grid: strike it and hear its modes, then glue its edges into a torus or a Klein bottle
+- [atom](https://github.com/pinktentacle/atom) -- eight hydrogen atoms: light them and hear their electrons come down the real levels, every jump a spectral line

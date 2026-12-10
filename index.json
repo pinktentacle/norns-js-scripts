@@ -216,6 +216,113 @@
       ],
       "repo": "https://github.com/pinktentacle/atom",
       "cover": "screenshots/cascade.png"
+    },
+    {
+      "name": "cercle",
+      "author": "pinktentacle",
+      "description": "a circle of drummers that plays what you tap, better: West African and Maghreb rhythms, solos, breaks",
+      "tags": [
+        "percussion",
+        "rhythm",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/cercle",
+      "cover": "screenshots/groove.png"
+    },
+    {
+      "name": "tchak",
+      "author": "pinktentacle",
+      "description": "beatbox a groove into the microphone and a drummer and a bass player play it, better",
+      "tags": [
+        "drums",
+        "beatbox",
+        "generative"
+      ],
+      "repo": "https://github.com/pinktentacle/tchak",
+      "cover": "screenshots/groove.png"
+    },
+    {
+      "name": "glane",
+      "author": "pinktentacle",
+      "description": "a drum machine made of the sounds around you: it gleans the clean sounds of the room",
+      "tags": [
+        "drums",
+        "sampler",
+        "field recording"
+      ],
+      "repo": "https://github.com/pinktentacle/glane",
+      "cover": "screenshots/playing.png"
+    },
+    {
+      "name": "filet",
+      "author": "pinktentacle",
+      "description": "a net cast over the last two minutes of your playing: K3 catches the loop that closes best",
+      "tags": [
+        "looper",
+        "sampler"
+      ],
+      "repo": "https://github.com/pinktentacle/filet",
+      "cover": "screenshots/loops.png"
+    },
+    {
+      "name": "tailleur",
+      "author": "pinktentacle",
+      "description": "hum a tune: it is written down, given chords and dressed in a style",
+      "tags": [
+        "accompaniment",
+        "harmony",
+        "generative"
+      ],
+      "repo": "https://github.com/pinktentacle/tailleur",
+      "cover": "screenshots/suit-bossa.png"
+    },
+    {
+      "name": "parole",
+      "author": "pinktentacle",
+      "description": "say a phrase: it is repeated until it sings, then a band comes in under it",
+      "tags": [
+        "voice",
+        "looper",
+        "generative"
+      ],
+      "repo": "https://github.com/pinktentacle/parole",
+      "cover": "screenshots/melody.png"
+    },
+    {
+      "name": "trio",
+      "author": "pinktentacle",
+      "description": "play a MIDI keyboard freely: an upright bass and brushes follow your rubato",
+      "tags": [
+        "jazz",
+        "midi",
+        "accompaniment"
+      ],
+      "repo": "https://github.com/pinktentacle/trio",
+      "cover": "screenshots/trio.png"
+    },
+    {
+      "name": "repartie",
+      "author": "pinktentacle",
+      "description": "trade fours: you play four bars, it answers by developing your idea",
+      "tags": [
+        "jazz",
+        "improvisation",
+        "generative"
+      ],
+      "repo": "https://github.com/pinktentacle/repartie",
+      "cover": "screenshots/chart.png"
+    },
+    {
+      "name": "charpente",
+      "author": "pinktentacle",
+      "description": "record four layers of eight bars, draw the energy, and it raises a piece from them",
+      "tags": [
+        "arranger",
+        "sampler",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/charpente",
+      "cover": "screenshots/roof.png"
     }
   ]
 }

@@ -3,6 +3,10 @@
 The list of the scripts made for [norns-js](https://github.com/pinktentacle/norns-js), which its script store
 reads: `index.json`. Each script is its own repository, named in the list, and the store installs it from there.
 
+`github.json` is the norns scripts found on GitHub -- tagged norns, or saying norns in their description, each one
+read to check it is a norns script -- written daily by the Action in `.github/workflows/scan.yml`
+(`scan-github.mjs`). The store shows them as a source of their own; nobody has reviewed them.
+
 Written by `tools/publish-own-scripts.ps1` in norns-js; changes made here are overwritten.
 
 - [no12](https://github.com/pinktentacle/no12) -- a pocket operator rhythm machine: sixteen sounds, patterns, and the PO-12's effects
@@ -23,3 +27,12 @@ Written by `tools/publish-own-scripts.ps1` in norns-js; changes made here are ov
 - [rig](https://github.com/pinktentacle/rig) -- two TB-303s, a TR-808 and a TR-909 on a grid: patterns, knobs that move, a song
 - [membrane](https://github.com/pinktentacle/membrane) -- a drum skin stretched over the grid: strike it and hear its modes, then glue its edges into a torus or a Klein bottle
 - [atom](https://github.com/pinktentacle/atom) -- eight hydrogen atoms: light them and hear their electrons come down the real levels, every jump a spectral line
+- [cercle](https://github.com/pinktentacle/cercle) -- a circle of drummers that plays what you tap, better: West African and Maghreb rhythms, solos, breaks
+- [tchak](https://github.com/pinktentacle/tchak) -- beatbox a groove into the microphone and a drummer and a bass player play it, better
+- [glane](https://github.com/pinktentacle/glane) -- a drum machine made of the sounds around you: it gleans the clean sounds of the room
+- [filet](https://github.com/pinktentacle/filet) -- a net cast over the last two minutes of your playing: K3 catches the loop that closes best
+- [tailleur](https://github.com/pinktentacle/tailleur) -- hum a tune: it is written down, given chords and dressed in a style
+- [parole](https://github.com/pinktentacle/parole) -- say a phrase: it is repeated until it sings, then a band comes in under it
+- [trio](https://github.com/pinktentacle/trio) -- play a MIDI keyboard freely: an upright bass and brushes follow your rubato
+- [repartie](https://github.com/pinktentacle/repartie) -- trade fours: you play four bars, it answers by developing your idea
+- [charpente](https://github.com/pinktentacle/charpente) -- record four layers of eight bars, draw the energy, and it raises a piece from them

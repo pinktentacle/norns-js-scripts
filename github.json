@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "entries": [
   {
    "project_name": "_taper",
@@ -607,7 +607,7 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-11",
    "cover": "screenshots/cascade.png"
   },
   {
@@ -1336,6 +1336,20 @@
    "pushed": "2023-05-03"
   },
   {
+   "project_name": "cercle",
+   "project_url": "https://github.com/pinktentacle/cercle",
+   "author": "pinktentacle",
+   "description": "A circle of drummers for norns that plays what you tap, better: West African and Maghreb rhythms, solos, breaks",
+   "tags": [
+    "grid",
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "cover": "screenshots/groove.png"
+  },
+  {
    "project_name": "cham",
    "project_url": "https://github.com/pinktentacle/cham",
    "author": "pinktentacle",
@@ -1348,7 +1362,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "cover": "screenshots/court.png"
   },
   {
@@ -1376,6 +1390,20 @@
    "created": "2024-07-15",
    "pushed": "2024-08-02",
    "cover": "assets/mod_menu_3.png"
+  },
+  {
+   "project_name": "charpente",
+   "project_url": "https://github.com/pinktentacle/charpente",
+   "author": "pinktentacle",
+   "description": "Eight bars raised into a piece, on norns: record four layers, draw the energy, and it arranges them",
+   "tags": [
+    "grid",
+    "sampler"
+   ],
+   "stars": 0,
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "cheat_codes",
@@ -1562,7 +1590,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "cover": "screenshots/lesson.png"
   },
   {
@@ -2295,7 +2323,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-04",
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "cover": "screenshots/rain.png"
   },
   {
@@ -2597,6 +2625,20 @@
    "pushed": "2025-10-09"
   },
   {
+   "project_name": "filet",
+   "project_url": "https://github.com/pinktentacle/filet",
+   "author": "pinktentacle",
+   "description": "A net cast over the last two minutes of your playing, for norns: K3 catches the loop that closes best",
+   "tags": [
+    "grid",
+    "looper"
+   ],
+   "stars": 0,
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "cover": "screenshots/opening.png"
+  },
+  {
    "project_name": "filtSaw",
    "project_url": "https://github.com/funkoftherob/filtSaw",
    "author": "funkoftherob",
@@ -2618,7 +2660,7 @@
    ],
    "stars": 0,
    "created": "2026-11-27",
-   "pushed": "2026-11-27",
+   "pushed": "2026-12-11",
    "cover": "screenshots/night.png"
   },
   {
@@ -3152,6 +3194,22 @@
    "pushed": "2022-09-03"
   },
   {
+   "project_name": "glane",
+   "project_url": "https://github.com/pinktentacle/glane",
+   "author": "pinktentacle",
+   "description": "A drum machine for norns made of the sounds around you: it gleans the clean sounds of the room",
+   "tags": [
+    "drum",
+    "grid",
+    "midi",
+    "sampler"
+   ],
+   "stars": 0,
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "cover": "screenshots/opening.png"
+  },
+  {
    "project_name": "glitchlets",
    "project_url": "https://github.com/schollz/glitchlets",
    "author": "schollz",
@@ -3265,7 +3323,7 @@
    ],
    "stars": 1,
    "created": "2026-12-07",
-   "pushed": "2026-12-10"
+   "pushed": "2026-12-11"
   },
   {
    "project_name": "grendy",
@@ -3725,7 +3783,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-11",
    "cover": "screenshots/playing.png"
   },
   {
@@ -3996,7 +4054,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "cover": "screenshots/gamelan.png"
   },
   {
@@ -4524,7 +4582,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "cover": "screenshots/frame.png"
   },
   {
@@ -4645,7 +4703,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "cover": "screenshots/hillside.png"
   },
   {
@@ -4743,7 +4801,7 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-11",
    "cover": "screenshots/drum.png"
   },
   {
@@ -5416,7 +5474,7 @@
    ],
    "stars": 0,
    "created": "2026-11-27",
-   "pushed": "2026-11-27",
+   "pushed": "2026-12-11",
    "cover": "screenshots/summer.png"
   },
   {
@@ -5857,7 +5915,7 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-10",
+   "pushed": "2026-12-11",
    "cover": "screenshots/wall.png"
   },
   {
@@ -5996,7 +6054,7 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-11-24",
+   "pushed": "2026-12-11",
    "cover": "screenshots/playing.png"
   },
   {
@@ -6829,6 +6887,20 @@
    "cover": "paranibbles.gif"
   },
   {
+   "project_name": "parole",
+   "project_url": "https://github.com/pinktentacle/parole",
+   "author": "pinktentacle",
+   "description": "Say a phrase into norns: it is repeated until it sings, then a band comes in under it",
+   "tags": [
+    "grid",
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "cover": "screenshots/opening.png"
+  },
+  {
    "project_name": "parrot",
    "project_url": "https://github.com/jaseknighter/parrot",
    "author": "jaseknighter",
@@ -7145,7 +7217,7 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-11-24",
+   "pushed": "2026-12-11",
    "cover": "screenshots/playing.png"
   },
   {
@@ -7478,7 +7550,7 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-11-24",
+   "pushed": "2026-12-11",
    "cover": "screenshots/dawn.png"
   },
   {
@@ -7624,8 +7696,22 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-11-24",
+   "pushed": "2026-12-11",
    "cover": "screenshots/stones.png"
+  },
+  {
+   "project_name": "repartie",
+   "project_url": "https://github.com/pinktentacle/repartie",
+   "author": "pinktentacle",
+   "description": "Trade fours with norns: you play four bars, it answers by developing your idea, over a small jazz band",
+   "tags": [
+    "grid",
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "repeater",
@@ -7736,7 +7822,7 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-11",
    "cover": "screenshots/playing.png"
   },
   {
@@ -8353,7 +8439,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-11",
    "cover": "screenshots/beach.png"
   },
   {
@@ -9025,6 +9111,20 @@
    "pushed": "2026-10-26"
   },
   {
+   "project_name": "tailleur",
+   "project_url": "https://github.com/pinktentacle/tailleur",
+   "author": "pinktentacle",
+   "description": "Hum a tune into norns: it writes it down, finds its chords and dresses it in a style",
+   "tags": [
+    "grid",
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "cover": "screenshots/opening.png"
+  },
+  {
    "project_name": "talbot",
    "project_url": "https://github.com/aidanreilly/talbot",
    "author": "aidanreilly",
@@ -9107,6 +9207,21 @@
    "created": "2024-07-16",
    "pushed": "2024-10-18",
    "cover": "images/splash.png"
+  },
+  {
+   "project_name": "tchak",
+   "project_url": "https://github.com/pinktentacle/tchak",
+   "author": "pinktentacle",
+   "description": "Beatbox a groove into norns and a drummer and a bass player play it, better",
+   "tags": [
+    "drum",
+    "grid",
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "teletype",
@@ -9442,6 +9557,20 @@
    "stars": 0,
    "created": "2026-10-15",
    "pushed": "2026-10-15"
+  },
+  {
+   "project_name": "trio",
+   "project_url": "https://github.com/pinktentacle/trio",
+   "author": "pinktentacle",
+   "description": "Play a MIDI keyboard freely, with rubato: an upright bass and a drummer with brushes follow your tempo, on norns",
+   "tags": [
+    "grid",
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-12-10",
+   "pushed": "2026-12-11",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "tropical",

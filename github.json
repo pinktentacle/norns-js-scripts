@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "entries": [
   {
    "project_name": "_taper",
@@ -3275,7 +3275,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-08-20",
-   "pushed": "2026-12-04",
+   "pushed": "2026-12-12",
    "cover": "screenshot.png"
   },
   {
@@ -6653,7 +6653,7 @@
    "tags": [],
    "stars": 4,
    "created": "2019-04-11",
-   "pushed": "2019-05-29"
+   "pushed": "2026-12-12"
   },
   {
    "project_name": "orbits",
@@ -9708,7 +9708,7 @@
    ],
    "stars": 8,
    "created": "2025-02-23",
-   "pushed": "2026-11-22",
+   "pushed": "2026-12-12",
    "cover": "screenshot.png"
   },
   {

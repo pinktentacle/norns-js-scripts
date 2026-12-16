@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "entries": [
   {
    "project_name": "_taper",
@@ -607,7 +607,7 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/cascade.png"
   },
   {
@@ -1346,7 +1346,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/groove.png"
   },
   {
@@ -1362,7 +1362,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/court.png"
   },
   {
@@ -1402,7 +1402,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/opening.png"
   },
   {
@@ -1590,7 +1590,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/lesson.png"
   },
   {
@@ -2635,7 +2635,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/opening.png"
   },
   {
@@ -2660,7 +2660,7 @@
    ],
    "stars": 0,
    "created": "2026-11-27",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/night.png"
   },
   {
@@ -3206,7 +3206,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/opening.png"
   },
   {
@@ -3323,7 +3323,7 @@
    ],
    "stars": 3,
    "created": "2026-12-07",
-   "pushed": "2026-12-14"
+   "pushed": "2026-12-15"
   },
   {
    "project_name": "grendy",
@@ -3783,7 +3783,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/playing.png"
   },
   {
@@ -4054,7 +4054,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/gamelan.png"
   },
   {
@@ -4582,7 +4582,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/frame.png"
   },
   {
@@ -4703,7 +4703,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/hillside.png"
   },
   {
@@ -4801,7 +4801,7 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/drum.png"
   },
   {
@@ -5433,7 +5433,7 @@
    ],
    "stars": 0,
    "created": "2026-10-07",
-   "pushed": "2026-10-07"
+   "pushed": "2026-12-15"
   },
   {
    "project_name": "mx.samples",
@@ -5474,7 +5474,7 @@
    ],
    "stars": 0,
    "created": "2026-11-27",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/summer.png"
   },
   {
@@ -5915,7 +5915,7 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/wall.png"
   },
   {
@@ -6054,7 +6054,7 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/playing.png"
   },
   {
@@ -6080,6 +6080,35 @@
    "stars": 0,
    "created": "2026-10-06",
    "pushed": "2026-10-06"
+  },
+  {
+   "project_name": "noiz_manifold",
+   "project_url": "https://github.com/SPIKE-the-Percussionist/noiz_manifold",
+   "author": "SPIKE-the-Percussionist",
+   "description": "noiz manifold wraps three closed strings around Calabi–Yau worlds on norns.",
+   "tags": [
+    "arc",
+    "grid"
+   ],
+   "stars": 0,
+   "created": "2026-12-03",
+   "pushed": "2026-12-04",
+   "cover": "doc/banner.png"
+  },
+  {
+   "project_name": "noiz_virus",
+   "project_url": "https://github.com/SPIKE-the-Percussionist/noiz_virus",
+   "author": "SPIKE-the-Percussionist",
+   "description": "noiz virus reads the real genomes of 42 viruses and plays them on norns.",
+   "tags": [
+    "arc",
+    "grid",
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-11-09",
+   "pushed": "2026-12-04",
+   "cover": "doc/banner.png"
   },
   {
    "project_name": "noize",
@@ -6833,9 +6862,9 @@
     "arc",
     "grid"
    ],
-   "stars": 0,
+   "stars": 1,
    "created": "2026-12-07",
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-15",
    "cover": "doc/banner.png"
   },
   {
@@ -6897,7 +6926,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/opening.png"
   },
   {
@@ -7217,7 +7246,7 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/playing.png"
   },
   {
@@ -7550,7 +7579,7 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/dawn.png"
   },
   {
@@ -7696,7 +7725,7 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/stones.png"
   },
   {
@@ -7710,7 +7739,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/opening.png"
   },
   {
@@ -7822,7 +7851,7 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/playing.png"
   },
   {
@@ -7934,7 +7963,7 @@
    ],
    "stars": 1,
    "created": "2026-11-01",
-   "pushed": "2026-11-23",
+   "pushed": "2026-12-15",
    "cover": "rotere1.png"
   },
   {
@@ -8381,6 +8410,16 @@
    "pushed": "2025-10-19"
   },
   {
+   "project_name": "shallows",
+   "project_url": "https://github.com/glassgarden/shallows",
+   "author": "glassgarden",
+   "description": "A k-field modulator script for norns to process audio signals",
+   "tags": [],
+   "stars": 0,
+   "created": "2026-12-15",
+   "pushed": "2026-12-15"
+  },
+  {
    "project_name": "shapes",
    "project_url": "https://github.com/tlubke/shapes",
    "author": "tlubke",
@@ -8439,7 +8478,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/beach.png"
   },
   {
@@ -9121,7 +9160,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/opening.png"
   },
   {
@@ -9220,7 +9259,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/opening.png"
   },
   {
@@ -9235,6 +9274,16 @@
    "stars": 0,
    "created": "2026-08-15",
    "pushed": "2026-08-15"
+  },
+  {
+   "project_name": "temper",
+   "project_url": "https://github.com/glassgarden/temper",
+   "author": "glassgarden",
+   "description": "A two-channel texture machine for norns",
+   "tags": [],
+   "stars": 0,
+   "created": "2026-12-15",
+   "pushed": "2026-12-15"
   },
   {
    "project_name": "template",
@@ -9569,7 +9618,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-11",
+   "pushed": "2026-12-15",
    "cover": "screenshots/opening.png"
   },
   {

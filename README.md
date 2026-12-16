@@ -25,6 +25,7 @@ Written by `tools/publish-own-scripts.ps1` in norns-js; changes made here are ov
 - [howl](https://github.com/pinktentacle/howl) -- a Juno-106 screaming into a distortion pedal, and a drum machine: the French-house groove
 - [elsewhere](https://github.com/pinktentacle/elsewhere) -- thirteen places to sit in and listen to: rain, the sea, a waterfall, the deep, forests, a night outside, a fire, a blizzard, a canyon, a summit
 - [rig](https://github.com/pinktentacle/rig) -- two TB-303s, a TR-808 and a TR-909 on a grid: patterns, knobs that move, a song
+- [squelch](https://github.com/pinktentacle/squelch) -- a TB-303 bass line: the 303's circuit, its sequencer, a drive and a delay; grid and knobs optional
 - [membrane](https://github.com/pinktentacle/membrane) -- a drum skin stretched over the grid: strike it and hear its modes, then glue its edges into a torus or a Klein bottle
 - [atom](https://github.com/pinktentacle/atom) -- eight hydrogen atoms: light them and hear their electrons come down the real levels, every jump a spectral line
 - [cercle](https://github.com/pinktentacle/cercle) -- a circle of drummers that plays what you tap, better: West African and Maghreb rhythms, solos, breaks

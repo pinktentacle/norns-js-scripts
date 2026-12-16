@@ -194,6 +194,18 @@
       "cover": "screenshots/playing.png"
     },
     {
+      "name": "squelch",
+      "author": "pinktentacle",
+      "description": "a TB-303 bass line: the 303's circuit, its sequencer, a drive and a delay; grid and knobs optional",
+      "tags": [
+        "acid",
+        "synth",
+        "sequencer"
+      ],
+      "repo": "https://github.com/pinktentacle/squelch",
+      "cover": "screenshots/playing.png"
+    },
+    {
       "name": "membrane",
       "author": "pinktentacle",
       "description": "a drum skin stretched over the grid: strike it and hear its modes, then glue its edges into a torus or a Klein bottle",

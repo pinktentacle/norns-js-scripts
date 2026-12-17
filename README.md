@@ -37,3 +37,6 @@ Written by `tools/publish-own-scripts.ps1` in norns-js; changes made here are ov
 - [trio](https://github.com/pinktentacle/trio) -- play a MIDI keyboard freely: an upright bass and brushes follow your rubato
 - [repartie](https://github.com/pinktentacle/repartie) -- trade fours: you play four bars, it answers by developing your idea
 - [charpente](https://github.com/pinktentacle/charpente) -- record four layers of eight bars, draw the energy, and it raises a piece from them
+- [metier](https://github.com/pinktentacle/metier) -- a loom of eight weavers: each follows one rule, and its cloth is its sound, its beat and its picture
+- [drap](https://github.com/pinktentacle/drap) -- a sheet on a line that you shake: its folds are the waveform, and a whole chord reads them
+- [mutants](https://github.com/pinktentacle/mutants) -- eight small creatures that sing softly together: keep the two you like, and breed a music by ear

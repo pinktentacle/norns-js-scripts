@@ -335,6 +335,42 @@
       ],
       "repo": "https://github.com/pinktentacle/charpente",
       "cover": "screenshots/roof.png"
+    },
+    {
+      "name": "metier",
+      "author": "pinktentacle",
+      "description": "a loom of eight weavers: each follows one rule, and its cloth is its sound, its beat and its picture",
+      "tags": [
+        "generative",
+        "synth",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/metier",
+      "cover": "screenshots/loom.png"
+    },
+    {
+      "name": "drap",
+      "author": "pinktentacle",
+      "description": "a sheet on a line that you shake: its folds are the waveform, and a whole chord reads them",
+      "tags": [
+        "synth",
+        "physics",
+        "ambient"
+      ],
+      "repo": "https://github.com/pinktentacle/drap",
+      "cover": "screenshots/sheet.png"
+    },
+    {
+      "name": "mutants",
+      "author": "pinktentacle",
+      "description": "eight small creatures that sing softly together: keep the two you like, and breed a music by ear",
+      "tags": [
+        "ambient",
+        "generative",
+        "grid"
+      ],
+      "repo": "https://github.com/pinktentacle/mutants",
+      "cover": "screenshots/brood.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "entries": [
   {
    "project_name": "_taper",
@@ -607,7 +607,7 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/cascade.png"
   },
   {
@@ -734,7 +734,7 @@
    ],
    "stars": 1,
    "created": "2026-06-06",
-   "pushed": "2026-06-06",
+   "pushed": "2026-12-17",
    "cover": "awake-ashsynth.png"
   },
   {
@@ -1362,7 +1362,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/court.png"
   },
   {
@@ -1402,7 +1402,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/opening.png"
   },
   {
@@ -1590,7 +1590,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/lesson.png"
   },
   {
@@ -2635,7 +2635,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/opening.png"
   },
   {
@@ -3206,7 +3206,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/opening.png"
   },
   {
@@ -3321,7 +3321,7 @@
    "tags": [
     "midi"
    ],
-   "stars": 3,
+   "stars": 4,
    "created": "2026-12-07",
    "pushed": "2026-12-16"
   },
@@ -3783,7 +3783,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/playing.png"
   },
   {
@@ -4054,7 +4054,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/gamelan.png"
   },
   {
@@ -4582,7 +4582,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/frame.png"
   },
   {
@@ -4703,7 +4703,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/hillside.png"
   },
   {
@@ -4801,7 +4801,7 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/drum.png"
   },
   {
@@ -6864,7 +6864,7 @@
    ],
    "stars": 1,
    "created": "2026-12-07",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-17",
    "cover": "doc/banner.png"
   },
   {
@@ -6926,7 +6926,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/opening.png"
   },
   {
@@ -7246,7 +7246,7 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/playing.png"
   },
   {
@@ -7739,7 +7739,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/opening.png"
   },
   {
@@ -7851,7 +7851,7 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/playing.png"
   },
   {
@@ -8415,9 +8415,10 @@
    "author": "glassgarden",
    "description": "A k-field modulator script for norns to process audio signals",
    "tags": [],
-   "stars": 0,
+   "stars": 1,
    "created": "2026-12-15",
-   "pushed": "2026-12-16"
+   "pushed": "2026-12-16",
+   "cover": "shallows.png"
   },
   {
    "project_name": "shapes",
@@ -8478,7 +8479,7 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/beach.png"
   },
   {
@@ -8504,7 +8505,7 @@
    ],
    "stars": 2,
    "created": "2026-10-09",
-   "pushed": "2026-10-30"
+   "pushed": "2026-12-16"
   },
   {
    "project_name": "showers-reels",
@@ -8881,6 +8882,21 @@
    "cover": "squares.png"
   },
   {
+   "project_name": "squelch",
+   "project_url": "https://github.com/pinktentacle/squelch",
+   "author": "pinktentacle",
+   "description": "A TB-303 bass line for norns: the 303's circuit, its sequencer, a drive and a delay",
+   "tags": [
+    "grid",
+    "sequencer",
+    "synth"
+   ],
+   "stars": 0,
+   "created": "2026-12-16",
+   "pushed": "2026-12-16",
+   "cover": "screenshots/playing.png"
+  },
+  {
    "project_name": "squid",
    "project_url": "https://github.com/notrobintaylor/squid",
    "author": "notrobintaylor",
@@ -9160,7 +9176,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/opening.png"
   },
   {
@@ -9259,7 +9275,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/opening.png"
   },
   {
@@ -9618,7 +9634,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "cover": "screenshots/opening.png"
   },
   {

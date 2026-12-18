@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "entries": [
   {
    "project_name": "_taper",
@@ -607,8 +607,8 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/cascade.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "audrey",
@@ -1346,8 +1346,8 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-15",
-   "cover": "screenshots/groove.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "cham",
@@ -1362,8 +1362,8 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/court.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "changes",
@@ -1402,7 +1402,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "cover": "screenshots/opening.png"
   },
   {
@@ -1590,8 +1590,8 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/lesson.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "combiner",
@@ -2010,6 +2010,21 @@
    "pushed": "2021-01-05"
   },
   {
+   "project_name": "drap",
+   "project_url": "https://github.com/pinktentacle/drap",
+   "author": "pinktentacle",
+   "description": "A sheet on a line that you shake, for norns: its folds are the waveform you hear (scanned synthesis)",
+   "tags": [
+    "grid",
+    "midi",
+    "synth"
+   ],
+   "stars": 0,
+   "created": "2026-12-17",
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
+  },
+  {
    "project_name": "dream-observer",
    "project_url": "https://github.com/unluogomoderatamentesicuro/dream-observer",
    "author": "unluogomoderatamentesicuro",
@@ -2323,8 +2338,8 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-04",
-   "pushed": "2026-12-11",
-   "cover": "screenshots/rain.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "elusive",
@@ -2403,7 +2418,7 @@
    "tags": [],
    "stars": 0,
    "created": "2025-11-01",
-   "pushed": "2026-12-16"
+   "pushed": "2026-12-17"
   },
   {
    "project_name": "ensemble_v11",
@@ -2635,7 +2650,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "cover": "screenshots/opening.png"
   },
   {
@@ -2660,8 +2675,8 @@
    ],
    "stars": 0,
    "created": "2026-11-27",
-   "pushed": "2026-12-15",
-   "cover": "screenshots/night.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "firefly",
@@ -3075,7 +3090,7 @@
    ],
    "stars": 0,
    "created": "2026-10-21",
-   "pushed": "2026-11-13"
+   "pushed": "2026-12-17"
   },
   {
    "project_name": "fx_resonator",
@@ -3206,7 +3221,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "cover": "screenshots/opening.png"
   },
   {
@@ -3275,7 +3290,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-08-20",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-17",
    "cover": "screenshot.png"
   },
   {
@@ -3323,7 +3338,7 @@
    ],
    "stars": 4,
    "created": "2026-12-07",
-   "pushed": "2026-12-16"
+   "pushed": "2026-12-17"
   },
   {
    "project_name": "grendy",
@@ -3663,6 +3678,17 @@
    "cover": "screenshot.png"
   },
   {
+   "project_name": "harold",
+   "project_url": "https://github.com/glassgarden/harold",
+   "author": "glassgarden",
+   "description": "A dark analogue delay for norns",
+   "tags": [],
+   "stars": 0,
+   "created": "2026-12-17",
+   "pushed": "2026-12-17",
+   "cover": "harold.png"
+  },
+  {
    "project_name": "haven",
    "project_url": "https://github.com/tai-studio/haven",
    "author": "tai-studio",
@@ -3770,6 +3796,17 @@
    "cover": "img/hopscotch.png"
   },
   {
+   "project_name": "householder",
+   "project_url": "https://github.com/glassgarden/householder",
+   "author": "glassgarden",
+   "description": "A bucket brigade reverb for norns",
+   "tags": [],
+   "stars": 0,
+   "created": "2026-12-17",
+   "pushed": "2026-12-17",
+   "cover": "householder.png"
+  },
+  {
    "project_name": "howl",
    "project_url": "https://github.com/pinktentacle/howl",
    "author": "pinktentacle",
@@ -3783,8 +3820,8 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/playing.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "humanizer",
@@ -4054,8 +4091,8 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/gamelan.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "kesh-jig-ambient0",
@@ -4437,6 +4474,20 @@
    "pushed": "2025-05-22"
   },
   {
+   "project_name": "longevity",
+   "project_url": "https://github.com/glassgarden/longevity",
+   "author": "glassgarden",
+   "description": "A one-band parametric EQ with tilt for norns",
+   "tags": [
+    "crow",
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-12-18",
+   "pushed": "2026-12-18",
+   "cover": "longevity.png"
+  },
+  {
    "project_name": "loom",
    "project_url": "https://github.com/markwheeler/loom",
    "author": "markwheeler",
@@ -4582,8 +4633,8 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/frame.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "macrocosm",
@@ -4703,8 +4754,8 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/hillside.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "manifold",
@@ -4801,8 +4852,8 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/drum.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "messiaen",
@@ -4836,6 +4887,22 @@
    "stars": 1,
    "created": "2026-03-12",
    "pushed": "2026-03-14"
+  },
+  {
+   "project_name": "metier",
+   "project_url": "https://github.com/pinktentacle/metier",
+   "author": "pinktentacle",
+   "description": "A loom of eight weavers for norns: each follows one rule, and its cloth is its sound, its beat and its picture",
+   "tags": [
+    "generative",
+    "grid",
+    "midi",
+    "synth"
+   ],
+   "stars": 0,
+   "created": "2026-12-17",
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "metrix",
@@ -5436,6 +5503,21 @@
    "pushed": "2026-12-15"
   },
   {
+   "project_name": "mutants",
+   "project_url": "https://github.com/pinktentacle/mutants",
+   "author": "pinktentacle",
+   "description": "Eight small creatures that sing softly together, for norns: keep the two you like and breed a music by ear",
+   "tags": [
+    "arc",
+    "generative",
+    "grid"
+   ],
+   "stars": 0,
+   "created": "2026-12-17",
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
+  },
+  {
    "project_name": "mx.samples",
    "project_url": "https://github.com/schollz/mx.samples",
    "author": "schollz",
@@ -5474,8 +5556,8 @@
    ],
    "stars": 0,
    "created": "2026-11-27",
-   "pushed": "2026-12-15",
-   "cover": "screenshots/summer.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "n-ir-ns",
@@ -5915,8 +5997,8 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-15",
-   "cover": "screenshots/wall.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "nice-tapes",
@@ -6054,8 +6136,8 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-15",
-   "cover": "screenshots/playing.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "noergaard",
@@ -6926,7 +7008,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "cover": "screenshots/opening.png"
   },
   {
@@ -7246,8 +7328,8 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/playing.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "pocketgrid",
@@ -7579,8 +7661,8 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-15",
-   "cover": "screenshots/dawn.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "rand_seq",
@@ -7725,8 +7807,8 @@
    ],
    "stars": 0,
    "created": "2026-11-24",
-   "pushed": "2026-12-15",
-   "cover": "screenshots/stones.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "repartie",
@@ -7739,7 +7821,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "cover": "screenshots/opening.png"
   },
   {
@@ -7851,8 +7933,8 @@
    ],
    "stars": 0,
    "created": "2026-12-07",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/playing.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "ripchord",
@@ -8235,7 +8317,7 @@
    ],
    "stars": 0,
    "created": "2026-05-24",
-   "pushed": "2026-10-24",
+   "pushed": "2026-12-17",
    "cover": "assets/grid.png"
   },
   {
@@ -8417,7 +8499,7 @@
    "tags": [],
    "stars": 1,
    "created": "2026-12-15",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "cover": "shallows.png"
   },
   {
@@ -8479,8 +8561,8 @@
    ],
    "stars": 0,
    "created": "2026-12-02",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/beach.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "shnth",
@@ -8893,8 +8975,8 @@
    ],
    "stars": 0,
    "created": "2026-12-16",
-   "pushed": "2026-12-16",
-   "cover": "screenshots/playing.png"
+   "pushed": "2026-12-17",
+   "cover": "screenshots/opening.png"
   },
   {
    "project_name": "squid",
@@ -9176,7 +9258,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "cover": "screenshots/opening.png"
   },
   {
@@ -9275,8 +9357,20 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "cover": "screenshots/opening.png"
+  },
+  {
+   "project_name": "Teammate",
+   "project_url": "https://github.com/pigeons-studio/Teammate",
+   "author": "pigeons-studio",
+   "description": "TEAMMATE.POTO — agent musical pour Monome Norns + version HTML (Pigeons Studio)",
+   "tags": [
+    "midi"
+   ],
+   "stars": 0,
+   "created": "2026-12-15",
+   "pushed": "2026-12-17"
   },
   {
    "project_name": "teletype",
@@ -9299,7 +9393,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-15",
-   "pushed": "2026-12-16"
+   "pushed": "2026-12-17"
   },
   {
    "project_name": "template",
@@ -9634,7 +9728,7 @@
    ],
    "stars": 0,
    "created": "2026-12-10",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "cover": "screenshots/opening.png"
   },
   {
@@ -9773,7 +9867,7 @@
    ],
    "stars": 8,
    "created": "2025-02-23",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-17",
    "cover": "screenshot.png"
   },
   {
@@ -10022,6 +10116,19 @@
    "stars": 3,
    "created": "2019-04-05",
    "pushed": "2019-04-05"
+  },
+  {
+   "project_name": "wilco",
+   "project_url": "https://github.com/glassgarden/wilco",
+   "author": "glassgarden",
+   "description": "An FM modulator/demodulator for norns",
+   "tags": [
+    "crow"
+   ],
+   "stars": 1,
+   "created": "2026-12-17",
+   "pushed": "2026-12-17",
+   "cover": "wilco.png"
   },
   {
    "project_name": "window-crowparator",

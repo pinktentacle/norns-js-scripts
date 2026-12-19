@@ -1,6 +1,6 @@
 {
  "catalog_name": "github",
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "entries": [
   {
    "project_name": "_taper",
@@ -3685,7 +3685,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-17",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-18",
    "cover": "harold.png"
   },
   {
@@ -3803,7 +3803,7 @@
    "tags": [],
    "stars": 0,
    "created": "2026-12-17",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-18",
    "cover": "householder.png"
   },
   {
@@ -6620,7 +6620,7 @@
    "tags": [
     "mod"
    ],
-   "stars": 0,
+   "stars": 1,
    "created": "2026-11-14",
    "pushed": "2026-11-17"
   },
@@ -9303,7 +9303,7 @@
    "author": "schollz",
    "description": "norns tape deck emulator.",
    "tags": [],
-   "stars": 25,
+   "stars": 26,
    "created": "2022-01-16",
    "pushed": "2023-08-14"
   },
